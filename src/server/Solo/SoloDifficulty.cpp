@@ -64,7 +64,7 @@ static const SOLO_DIFFICULTY_CONFIG kDifficultyPresets[6] = {
 	// 3: 🟣 Easy FUN (Elysium) - same stats as Easy, with FUN shops
 	{
 		300,   // expRate
-		300,   // eventExpRate
+		3000,   // eventExpRate
 		150,   // itemDropRate
 		100,   // zenDropRate
 		300,   // resetLevel
