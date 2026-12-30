@@ -1,0 +1,22 @@
+name: Build WASM Server
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: latest
+      - name: Build muserver
+        run: |
+          emcmake cmake -S src/server -B src/server/build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          ninja -C src/server/build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muserver-web
+          path: |
+            src/server/build/muserver.js
+            src/server/build/muserver.wasm
+            src/server/build/muserver.data
