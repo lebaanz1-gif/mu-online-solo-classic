@@ -85,10 +85,10 @@ CommandResetSkill_AL2=0
 CommandResetSkill_AL3=0
 
 ; Move character (0 = No / 1 = Safe Zone / 2 = Select Character)
-CommandResetMove_AL0=1
-CommandResetMove_AL1=1
-CommandResetMove_AL2=1
-CommandResetMove_AL3=1
+CommandResetMove_AL0=0
+CommandResetMove_AL1=0
+CommandResetMove_AL2=0
+CommandResetMove_AL3=0
 
 ; Maximum resets 
 CommandResetLimit_AL0=10000
@@ -190,10 +190,10 @@ CommandGrandResetSkill_AL2=0
 CommandGrandResetSkill_AL3=0
 
 ; Move character (0 = No / 1 = Safe Zone / 2 = Select Character)
-CommandGrandResetMove_AL0=1
-CommandGrandResetMove_AL1=1
-CommandGrandResetMove_AL2=1
-CommandGrandResetMove_AL3=1
+CommandGrandResetMove_AL0=0
+CommandGrandResetMove_AL1=0
+CommandGrandResetMove_AL2=0
+CommandGrandResetMove_AL3=0
 
 ; Maximum resets 
 CommandGrandResetLimit_AL0=10000
