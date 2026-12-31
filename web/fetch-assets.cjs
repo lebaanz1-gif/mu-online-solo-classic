@@ -26,6 +26,7 @@ const ASSETS = [
     {
         name: 'shell_login.data',
         urls: [
+            'https://github.com/lebaanz1-gif/mu-online-solo-classic/releases/download/game-assets/shell_login.data',
             'https://github.com/andvolodko/mu-online-solo-classic/releases/download/game-assets/shell_login.data',
             'https://andvolodko.github.io/mu-online-solo-classic/shell_login.data'
         ]
