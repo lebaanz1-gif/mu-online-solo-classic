@@ -27,10 +27,13 @@ jobs:
           cp src/server/build/muserver.js src/server/build/muserver.wasm src/server/build/muserver.data "$WEB_DIR/"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$WEB_DIR/muserver.js" "$WEB_DIR/muserver.wasm" "$WEB_DIR/muserver.data"
+          git add -f "$WEB_DIR/muserver.js" "$WEB_DIR/muserver.wasm" "$WEB_DIR/muserver.data"
+          git status --short
           if ! git diff --cached --quiet; then
             git commit -m "chore(web): update muserver wasm bundle"
             git push
+          else
+            echo "Khong co thay doi nao trong web/ de commit"
           fi
 
       - uses: actions/upload-artifact@v4
