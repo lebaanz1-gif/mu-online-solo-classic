@@ -22,11 +22,12 @@ jobs:
 
       - name: Sync to web folder
         run: |
-          mkdir -p <thu_muc_web>
-          cp src/server/build/muserver.js src/server/build/muserver.wasm src/server/build/muserver.data <thu_muc_web>/
+          WEB_DIR="web"
+          mkdir -p "$WEB_DIR"
+          cp src/server/build/muserver.js src/server/build/muserver.wasm src/server/build/muserver.data "$WEB_DIR/"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add <thu_muc_web>/muserver.js <thu_muc_web>/muserver.wasm <thu_muc_web>/muserver.data
+          git add "$WEB_DIR/muserver.js" "$WEB_DIR/muserver.wasm" "$WEB_DIR/muserver.data"
           if ! git diff --cached --quiet; then
             git commit -m "chore(web): update muserver wasm bundle"
             git push
